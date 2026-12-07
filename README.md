@@ -1,0 +1,1 @@
+# Grafik-Energi-kinetik-
